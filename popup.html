@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Snippet</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Smart Snippet</h2>
+
+    <div class="input-area">
+      <textarea id="snippetText" placeholder="Paste or write a snippet..."></textarea>
+      <input type="text" id="snippetTag" placeholder="Add a tag or note (optional)" />
+      <button id="saveSnippet">Save Snippet</button>
+    </div>
+    <div class="searchContainer">
+      <div class="searchInputContainer">
+        <input type="text" id="searchSnippet" class="searchSnippet" placeholder="Search snippets..." />
+      </div>
+      <div class="sortContainer">
+        <select id="sortSelect">
+          <option value="newest" selected>Newest</option>
+          <option value="oldest">Oldest</option>
+          <option value="tag">Tag (A–Z)</option>
+        </select>
+      </div>
+    </div>
+
+
+    <div id="snippetsList" class="snippets-list">
+      <!-- Rendered snippets appear here -->
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

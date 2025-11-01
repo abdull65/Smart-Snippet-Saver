@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Snippet",
+  "version": "1.0",
+  "description": "Save text snippets and notes from any webpage in one click.",
+  "permissions": ["storage", "activeTab", "scripting", "contextMenus", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
